@@ -11,7 +11,31 @@
 - `modules/06_vuln_scan.sh` — Trivy OS vulnerability scanner
 - `modules/07_audit_logs.sh` — Audit log viewer, search, and filtering
 
-## How to install BASH script
+## Prerequisites
+
+Before running the script, ensure your environment meets the following requirements:
+
+### 1. Operating System & Shell
+- **OS:** Any Debian/Ubuntu-based (`apt`) or Arch-based (`pacman`) Linux distribution
+- **Shell:** **Bash 4.0+** (required for `mapfile` and associative/indexed array slicing)
+- **Privileges:** Root or `sudo` access (`EUID=0` is enforced on launch)
+
+### 2. Core System Utilities (Pre-installed on most distributions)
+- `coreutils`, `findutils`, `grep`, `gawk`, `tar`, `gzip`, `procps` (`ps`), `systemd` (`systemctl`), and `cron`
+- `passwd` / `shadow` (`useradd`, `usermod`, `gpasswd`, `getent`) for RBAC group management
+
+### 3. Optional Feature Dependencies
+Install these packages if you plan to use role-based binary permissions, vulnerability scanning, or secondary package ecosystems:
+
+| Feature | Required Package | Debian / Ubuntu Install | Arch Linux Install |
+| :--- | :--- | :--- | :--- |
+| **RBAC Binary Permissions** | `acl` (`setfacl`) | `sudo apt install acl` | `sudo pacman -S acl` |
+| **Vulnerability Scanning** | `trivy` | [Trivy Installation Guide](https://github.io) | `sudo pacman -S trivy` |
+| **Flatpak Metadata/Updates** | `flatpak` | `sudo apt install flatpak` | `sudo pacman -S flatpak` |
+| **Snap Metadata/Updates** | `snapd` | `sudo apt install snapd` | `yay -S snapd` |
+
+
+## How to run BASH script
 ```bash
 unzip syspkg_manager.zip
 cd syspkg_manager
