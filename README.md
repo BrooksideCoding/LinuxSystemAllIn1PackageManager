@@ -30,7 +30,7 @@ Install these packages if you plan to use role-based binary permissions, vulnera
 | Feature | Required Package | Debian / Ubuntu Install | Arch Linux Install |
 | :--- | :--- | :--- | :--- |
 | **RBAC Binary Permissions** | `acl` (`setfacl`) | `sudo apt install acl` | `sudo pacman -S acl` |
-| **Vulnerability Scanning** | `trivy` | [Trivy Installation Guide](https://github.io) | `sudo pacman -S trivy` |
+| **Vulnerability Scanning** | `trivy` | [Trivy Installation Guide](https://trivy.dev/docs/latest/getting-started/installation/) | `sudo pacman -S trivy` |
 | **Flatpak Metadata/Updates** | `flatpak` | `sudo apt install flatpak` | `sudo pacman -S flatpak` |
 | **Snap Metadata/Updates** | `snapd` | `sudo apt install snapd` | `yay -S snapd` |
 
