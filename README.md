@@ -1,6 +1,6 @@
-# SysPkg Manager (Modular v1.1)
+# All-in-One Linux Package and Resource Manager
 
-## Directory Layout
+## Directory Layout and functions
 - `syspkg.sh` — Main entry point & interactive menu router
 - `lib/common.sh` — Shared environment variables, root privilege check, RBAC group setup, logging, and package manager detection
 - `modules/01_update_db.sh` — Package database updater (`apt`, `pacman`, `flatpak`, `snap`)
@@ -11,7 +11,7 @@
 - `modules/06_vuln_scan.sh` — Trivy OS vulnerability scanner
 - `modules/07_audit_logs.sh` — Audit log viewer, search, and filtering
 
-## Quick Start
+## How to install BASH script
 ```bash
 unzip syspkg_manager.zip
 cd syspkg_manager
